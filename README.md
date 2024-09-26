@@ -11,7 +11,7 @@
 <br/>
 
 - 🔭 I’m currently studying on [HvA](https://www.hva.nl/).
-- 🌱 I’m currently learning more about [TypeScipt](https://www.typescriptlang.org/) and [Laravel](https://laravel.com/).
+- 🌱 I’m currently learning more about [Java](https://www.java.com/en/download/help/whatis_java.html).
 - 💬 Ask me about Front-End or Back-End related stuff.
 - 📫 How to reach me: [Linkedin - Ersin Karaduman](https://www.linkedin.com/in/ersin-karaduman-b49130217/)
 - ⚡ Hobby's: Gaming and writing code!
